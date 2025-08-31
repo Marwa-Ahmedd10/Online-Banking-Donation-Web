@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <script src="../Java Script/dP.js"></script>
+
+    <style>
+        @import url("../CSS/homeCSS.css");
+
+        table {
+            font-family: arial, sans-serif;
+            border-collapse: collapse;
+            width: 90%;
+            margin:70px;
+        }
+
+        td, th {
+            border: 1px solid #dddddd;
+            text-align: left;
+            padding: 8px;
+        }
+
+        tr:nth-child(even) {
+            background-color: #dddddd;
+        }
+    
+    </style>
+    <title>Blood Bank</title>
+</head>
+<body onload="load();">
+    <div id="header" class="head">
+        <a href="home.html">
+            <img src="../Images/logo.png" alt="Online Blood Banking System">
+        </a>
+    </div>
+  
+    <p>
+     BLOOD REQUESTS LISTS
+    </p>
+    <table class="table" id="mytable">
+        
+        <thead>
+            <tr>
+                <th onclick="sortTable(0)" scope="col">#</th>
+                <th onclick="sortTable(1)" scope="col">Name</th>
+                <th onclick="sortTable(2)" scope="col">Mobile No</th>
+                <th onclick="sortTable(3)" scope="col">Email</th>
+                <th onclick="sortTable(4)" scope="col">Age</th>
+                <th onclick="sortTable(5)" scope="col">Gender</th>
+                <th onclick="sortTable(6)" scope="col">Blood Group</th>
+                <th onclick="sortTable(7)" scope="col">Address</th>
+                <th onclick="sortTable(8)" scope="col">Message</th>
+                <th onclick="sortTable(9)" scope="col">action</th>
+            </tr>
+        </thead>
+
+        <tr>
+            <th scope="row">1</th>
+            <td>Alfreds Futterkiste</td>
+            <td>1234567</td>
+            <td>alfred@gmail.com</td>
+            <td>25</td>
+            <td>Male</td>
+            <td>A+</td>
+            <td>Test</td>
+            <td>Blood Donor</td>
+            <td>
+                <button onclick="Confirm()">Accept</button>
+                <button onclick="Reject()">Reject</button>
+            </td>
+        </tr>
+        <tr>
+            <th scope="row">2</th>
+            <td>John Alonso</td>
+            <td>3456865</td>
+            <td>John@gmail.com</td>
+            <td>35</td>
+            <td>Male</td>
+            <td>O+</td>
+            <td>Demo</td>
+            <td>Blood Donor</td>
+            <td>
+                <button onclick="Confirm()">Accept</button>
+                <button onclick="Reject()">Reject</button>
+            </td>
+        </tr>
+        <tr>
+            <th scope="row">3</th>
+            <td>Di Maria</td>
+            <td>4545454</td>
+            <td>marias@gmail.com</td>
+            <td>27</td>
+            <td>Male</td>
+            <td>AB-</td>
+            <td>Demo</td>
+            <td>Blood Donor</td>
+            <td>
+                <button onclick="Confirm()">Accept</button>
+                <button onclick="Reject()">Reject</button>
+            </td>
+        </tr>
+        <tr>
+            <th scope="row">4</th>
+            <td>Ava Addams</td>
+            <td>5489651</td>
+            <td>avaa@gmail.com</td>
+            <td>28</td>
+            <td>Female</td>
+            <td>AB+</td>
+            <td>Demo</td>
+            <td>Blood Donor</td>
+            <td>
+                <button onclick="Confirm()">Accept</button>
+                <button onclick="Reject()">Reject</button>
+            </td>
+        </tr>
+        <tr>
+            <th scope="row">5</th>
+            <td>Loren Gray</td>
+            <td>4489168</td>
+            <td>loren@gmail.com</td>
+            <td>23</td>
+            <td>Female</td>
+            <td>O+</td>
+            <td>Demo</td>
+            <td>Blood Donor</td>
+            <td>
+                <button onclick="Confirm()">Accept</button>
+                <button onclick="Reject()">Reject</button>
+            </td>
+        </tr>
+        <tr>
+            <th scope="row">6</th>
+            <td>Renee</td>
+            <td>23432564</td>
+            <td>mads@gmail.com</td>
+            <td>28</td>
+            <td>Female</td>
+            <td>A+</td>
+            <td>Demo</td>
+            <td>Blood Donor</td>
+            <td>
+                <button onclick="Confirm()">Accept</button>
+                <button onclick="Reject()">Reject</button>
+            </td>
+        </tr>
+        <tr>
+            <th scope="row">7</th>
+            <td>Mel Gomez</td>
+            <td>89560552</td>
+            <td>mads@gmail.com</td>
+            <td>28</td>
+            <td>Female</td>
+            <td>A+</td>
+            <td>Demo</td>
+            <td>Blood Donor</td>
+            <td>
+                <button onclick="Confirm()">Accept</button>
+                <button onclick="Reject()">Reject</button>
+            </td>
+        </tr>
+        <tr>
+            <th scope="row">8</th>
+            <td>Atom</td>
+            <td>11234667</td>
+            <td>atom@gmail.com</td>
+            <td>20</td>
+            <td>Male</td>
+            <td>O+</td>
+            <td>Demo</td>
+            <td>Blood Donor</td>
+            <td>
+                <button onclick="Confirm()">Accept</button>
+                <button onclick="Reject()">Reject</button>
+            </td>
+        </tr>
+
+        <tr>
+            <th scope="row">9</th>
+            <td>Maddie</td>
+            <td>9963054</td>
+            <td>demo@gmail.com</td>
+            <td>28</td>
+            <td>Female</td>
+            <td>A+</td>
+            <td>Demo</td>
+            <td>Blood Donor</td>
+            <td>
+                <button onclick="Confirm()">Accept</button>
+                <button onclick="Reject()">Reject</button>
+            </td>
+        </tr>
+        <tr>
+            <th scope="row">10</th>
+            <td>Hope</td>
+            <td>5489651</td>
+            <td>test@gmail.com</td>
+            <td>28</td>
+            <td>Female</td>
+            <td>B+</td>
+            <td>Demo</td>
+            <td>Blood Donor</td>
+            <td>
+                <button onclick="Confirm()">Accept</button>
+                <button onclick="Reject()">Reject</button>
+            </td>
+        </tr>
+        <tr>
+            <th scope="row">11</th>
+            <td>Nuran</td>
+            <td>11111111</td>
+            <td>test@gmail.com</td>
+            <td>28</td>
+            <td>Female</td>
+            <td>B-</td>
+            <td>Demo</td>
+            <td>Blood Donor</td>
+            <td>
+                <button onclick="Confirm()">Accept</button>
+                <button onclick="Reject()">Reject</button>
+            </td>
+        </tr>
+        <tr>
+            <th scope="row">12</th>
+            <td>lorem</td>
+            <td>5489651</td>
+            <td>test@gmail.com</td>
+            <td>28</td>
+            <td>Male</td>
+            <td>AB+</td>
+            <td>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ullam assumenda earum cumque necessitatibus vel molestiae hic odit ab nam officia ad quae aspernatur sunt reiciendis, neque consequuntur minima? Hic, vel.</td>
+            <td>Blood Donor</td>
+            <td>
+                <button type="button" id="acceptbtn" value="0" onclick="Confirm()"> Accept</button>
+                <button type="button" id="rejectbtn" value="0" onclick="Reject()">Reject</button>
+            </td>
+        </tr>
+    </table>
+
+
+
+</body>
+
+</html>
+

@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title> Request Blood  | Online Blood Banking Website</title>
+    <link href="../CSS/requestBlood.css"rel="stylesheet" />
+    
+
+</head>
+    
+<body onload="load();">
+    <div id="header" class="head">
+        <a href="home.html">
+            <img src="../Images/logo.png" alt="Online Blood Banking System">
+        </a>
+    </div>
+    <div>
+       
+        <form>
+            <fieldset>
+                <h2>
+                    REQUEST BLOOD FORM
+                </h2>
+            </fieldset>
+            <fieldset>
+                <h2>Patient Details</h2>
+                <p>Patient Name <span class="required">*</span></p>
+                <input name="PatientName" type="text" id="PatientName" required="" placeholder="Patient Name" /><br />
+                <p>Doctor Name <span class="required">*</span></p>
+
+                <input name="DoctorName" type="text" id="DoctorName" required="" placeholder="Doctor Name" /><br />
+                <p>  Blood Group <span class="required">*</span></p>
+                <select>
+                    <option value="00000000-0000-0000-0000-000000000000">--Blood Group--</option>
+                    <option value="06000000-0000-0000-0000-000000000002">A-</option>
+                    <option value="06000000-0000-0000-0000-000000000001">A+</option>
+                    <option value="06000000-0000-0000-0000-000000000006">AB-</option>
+                    <option value="06000000-0000-0000-0000-000000000005">AB+</option>
+                    <option value="06000000-0000-0000-0000-000000000004">B-</option>
+                    <option value="06000000-0000-0000-0000-000000000003">B+</option>
+                    <option value="06000000-0000-0000-0000-000000000008">O-</option>
+                    <option value="06000000-0000-0000-0000-000000000007">O+</option>
+                </select><br />
+                <p> city<span class="required">*</span></p>
+                <select id="city" name="city">
+                    <option value="alexandria">Alexandria</option>
+                    <option value="cairo">Cairo</option>
+                    <option value="giza">Giza</option>
+                    <option value="portsaid">Portsaid</option>
+                    <option value="suez">Suez</option>
+                    <option value="luxor">Luxor</option>
+                    <option value="tanta">Tanta</option>
+                    <option value="aswan">Aswan</option>
+                    <option value="mansura">Mansura</option>
+                    <option value="asyut">Asyut</option>
+                    <option value="ismallia">Ismallia</option>
+                    <option value="fayyum">Fayyum</option>
+                    <option value="damietta">Damietta</option>
+                    <option value="damnhur">Damnhur</option>
+                    <option value="minya">Minya</option>
+                    <option value="qena">Qena</option>
+                    <option value="kafr el-sheikh">Kafr el-sheikh</option>
+                    <option value="marsa matruh">Marsa Matruh</option>
+
+                </select><br />
+                <p> Hospital Name & Address  <span class="required">*</span></p>
+                <input name=" Hospital Name & Address" type="text"
+                       id="Hospital Name & Address" required="" placeholder="Hospital Name & Address" />
+
+            </fieldset>
+
+            <fieldset>
+                <h2>Contact Details</h2>
+                <p>  Contact Name <span class="required">*</span></p>
+
+                <input name="ContactName" type="text" id="ContactName" required="" placeholder="Contact Name" /><br />
+                <p>  Mobile No. <span class="required">*</span></p>
+
+                <input name="Contact" type="text" id="contact" required="" placeholder="Mobile No."  /><br />
+                <p> Date When Need <span class="required">*</span></p>
+                <input name="WhenNeed" type="text" id="WhenNeed" placeholder="type here.." /><br />
+                <p> Priorty <span class="required">*</span></p>
+                <select name="Priorty" id="Priorty">
+                    <option value="0">-- Priorty Type --</option>
+                    <option value="Normal">Normal</option>
+                    <option value="Early">Early</option>
+
+                </select><br />
+                <p> Email <span class="required">*</span></p>
+                <input name="Email" type="text" id="Email" placeholder="Email" /><br />
+                <p>Other Message</p>
+                <input name="Description" type="text" id="Description" placeholder="other message" /><br />
+                <p id="result"></p>
+                <button type="button" id="submitbtn" value="0" onclick="goto();">Submit</button>
+            </fieldset>
+        </form>
+    </div>
+
+<script>
+    function goto() {
+        document.getElementById("submitbtn").style.borderStyle = "inset";
+        window.location.replace("home.html");
+        return true;
+    }
+</script>
+</body>
+
+</html>

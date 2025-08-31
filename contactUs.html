@@ -1,0 +1,67 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Online Blood Banking Website</title>
+    <link href="../CSS/ContactUs.css" rel="stylesheet">
+</head>
+
+<body onload="load();">
+
+    <div id="header">
+        <a href="home.html">
+            <img src="../Images/logo.png" alt="Online Blood Banking System">
+        </a>
+    </div>
+    <div>
+        <h1>Contact Us Form</h1>
+
+        <div class="container">
+            <form>
+                <label for="fname">First Name</label>
+                <input type="text" id="fname" name="firstname" placeholder="Your name..">
+
+                <label for="lname">Last Name</label>
+                <input type="text" id="lname" name="lastname" placeholder="Your last name..">
+
+                <label for="city">City</label>
+                <select id="city" name="city">
+                    <option value="alexandria">Alexandria</option>
+                    <option value="cairo">Cairo</option>
+                    <option value="giza">Giza</option>
+                    <option value="portsaid">Portsaid</option>
+                    <option value="suez">Suez</option>
+                    <option value="luxor">Luxor</option>
+                    <option value="tanta">Tanta</option>
+                    <option value="aswan">Aswan</option>
+                    <option value="mansura">Mansura</option>
+                    <option value="asyut">Asyut</option>
+                    <option value="ismallia">Ismallia</option>
+                    <option value="fayyum">Fayyum</option>
+                    <option value="damietta">Damietta</option>
+                    <option value="damnhur">Damnhur</option>
+                    <option value="minya">Minya</option>
+                    <option value="qena">Qena</option>
+                    <option value="kafr el-sheikh">Kafr el-sheikh</option>
+                    <option value="marsa matruh">Marsa Matruh</option>
+
+                </select>
+
+                <label for="subject">Subject</label>
+                <textarea id="subject" name="subject" placeholder="Write something.." style="height:200px"></textarea>
+                <button type="button" id="submitbtn" value="0" onclick="goto();">Submit</button>
+               
+            </form>
+        </div>
+    </div>
+<script>
+    
+    function goto() {
+        document.getElementById("submitbtn").style.borderStyle = "inset";
+        window.location.replace("home.html");
+        return true;
+    }
+</script>
+</body>
+</html>

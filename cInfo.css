@@ -1,0 +1,9 @@
+﻿@import url("homeCSS.css");
+
+p, h2 ,li{
+    margin: 30px auto;
+    width: 1000px;
+    text-align:left;
+    font-size: 20px;
+    font-family: sans-serif;
+}

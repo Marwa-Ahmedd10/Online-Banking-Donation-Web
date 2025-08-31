@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html>
+
+    <head>
+        <title>Online Blood Banking Website</title>
+        <link href="../CSS/homeCSS.css" rel="stylesheet">
+        <link href="https://fonts.googleapis.com/css2?family=Patua+One&display=swap" rel="stylesheet">
+        <!-- <script src="../Java Script/homeJS.js"></script> -->
+    </head>
+
+    <body>
+        <div id="header" class="head">
+            <a href="home.html"><img src="../Images/logo.png" alt="Online Blood Banking System">
+            </a>
+        </div>
+        <div id="log_sign">
+            <li><a href="login.html">Login</a></li>
+            <li><a href="signup.html">Sign Up</a></li>
+        </div>
+        <div id="navbar">
+            <div id="nav">
+                <div id="donor">
+                    <li><a href="#">DONATE BLOOD</a></li>
+                    <nav class="content">
+                        <li><a href="donor page.html">DONATE PAGE</a></li>
+                        <li><a href="donorFAQ.html">DONOR FAQS</a></li>
+                    </nav>
+                </div>
+                <div id="blood request">
+                    <li><a href="#">REQUEST BLOOD</a></li>
+                    <nav class="content">
+                        <li><a href="RequestBlood.html">REQUEST BLOOD FORM</a></li>
+                        <li><a href="acceptorFAQ.html">ACCEPTOR FAQS</a></li>
+                    </nav>
+                </div>
+                <div id="COVID-19 Response">
+                    <li><a href="#">COVID-19 Response</a></li>
+                    <nav class="content">
+                        <li><a href="cInfo.html">covid-19 info</a></li>
+                    </nav>
+                </div>
+                <div id="more">
+                    <li><a href="#">MORE</a></li>
+                    <nav class="content">
+                        <li><a href="bGuide.html">Blood type guide</a></li>
+                        <li><a href="aboutUs.html">About Us</a></li>
+                        <li><a href="contactUS.html">Contact Us</a></li>
+                    </nav>
+                </div>
+                <div id="acc">
+                    <li><a href="acc.html">My Account</a></li>
+                </div>
+
+            </div>
+        </div>
+        <div class="slideshow-container">
+            <div class="mySlides fade">
+                <div class="numbertext">1 / 3</div>
+                <img src="../Images/pic1.png">
+            </div>
+            <div class="mySlides fade">
+                <div class="numbertext">2 / 3</div>
+                <img src="../Images/pic2.png">
+            </div>
+            <div class="mySlides fade">
+                <div class="numbertext">3 / 3</div>
+                <img src="../Images/pic3.jpg">
+            </div>
+        </div>
+        <br>
+        <div style="text-align:center">
+            <span class="dot"></span>
+            <span class="dot"></span>
+            <span class="dot"></span>
+        </div>
+        <script>
+            var slideIndex = 0;
+            showSlides();
+
+            function showSlides()
+            {
+                var i;
+                var slides = document.getElementsByClassName( "mySlides" );
+                var dots = document.getElementsByClassName( "dot" );
+                for ( i = 0; i < slides.length; i++ ) {
+                    slides[ i ].style.display = "none";
+                }
+                slideIndex++;
+                if ( slideIndex > slides.length ) { slideIndex = 1 }
+                for ( i = 0; i < dots.length; i++ ) {
+                    dots[ i ].className = dots[ i ].className.replace( " active", "" );
+                }
+                slides[ slideIndex - 1 ].style.display = "block";
+                dots[ slideIndex - 1 ].className += " active";
+                setTimeout( showSlides, 3000 ); // Change image every 3 seconds
+            }
+        </script>
+        <div id="foot">
+            <footer>
+                Copyright &copy; 2022<a href="https://ejust.edu.eg/">EJUST</a>|All rights reserved|<a href="privacyPolicy.html">Privacy policy</a>
+            </footer>
+        </div>
+    </body>
+
+</html>
